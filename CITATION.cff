@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Gravity during solar eclipses: 59 eclipses with superconducting gravimeters"
+message: "If you use this work, please cite this repository and the data set of W. Luan (doi:10.5281/zenodo.14545565)."
+type: software
+authors:
+  - alias: Lizzy
+repository-code: "https://github.com/liss-zy00/eclipse-gravity-check"
+license: MIT
+date-released: 2026-12-31

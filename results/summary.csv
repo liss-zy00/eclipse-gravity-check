@@ -1,0 +1,13 @@
+test,main_test,eclipses,station_eclipse_pairs,effect_uGal,error_uGal,p,limit95_uGal
+"bell, Sun up",yes,48,192,-0.0110,0.0183,0.547,0.0421
+"double dip at local contacts, Sun up",yes,45,181,-0.0109,0.0135,0.423,0.0332
+"double dip at global contacts, no local eclipse",yes,59,857,-0.0044,0.0045,0.322,0.0118
+"bell, no local eclipse",yes,59,857,-0.0036,0.0047,0.436,0.0114
+step between contacts,no,45,181,-0.0021,0.0075,0.779,0.0154
+"double dip, 15 min wide",no,45,181,-0.0201,0.0244,0.410,0.0600
+"double dip, 60 min wide",no,45,181,-0.0082,0.0097,0.400,0.0240
+"double dip, magnitude > 0.5",no,31,100,-0.0166,0.0158,0.296,0.0419
+"bell, magnitude > 0.5",no,31,100,-0.0161,0.0185,0.381,0.0469
+shielding (covered fraction x sine of altitude),no,55,458,-0.0209,0.0256,0.412,0.0637
+"bell, Sun down",no,47,278,0.0226,0.0190,0.234,0.0545
+"double dip, Sun down",no,45,246,0.0191,0.0111,0.085,0.0371
